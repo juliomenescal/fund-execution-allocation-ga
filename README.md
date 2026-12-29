@@ -34,11 +34,11 @@ The useful idea is the move design more than the population. These numbers measu
 
 An allocation is an integer matrix $X$ with one row per execution and one column per fund. Execution $i$ has quantity $q_i$ and price $P_i$; fund $j$ has target quantity $Q_j$; and $\sum_i q_i = \sum_j Q_j$. The number of shares of execution $i$ given to fund $j$ is $X_{ij}$:
 
-$$
+```math
 \min_X \; \frac{1}{m}\sum_{j=1}^{m}\left|\frac{\sum_i X_{ij}P_i}{Q_j} - P^{*}\right|
 \quad\text{s.t.}\quad
 \sum_j X_{ij}=q_i,\quad \sum_i X_{ij}=Q_j,\quad X_{ij}\in\mathbb{Z}_{\ge 0}
-$$
+```
 
 $P^{*}$ is the order's volume-weighted average price (VWAP). The objective is the mean absolute deviation of the funds' average prices, in currency per share. Every fund has the same weight, whatever its size.
 
