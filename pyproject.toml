@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fund-execution-allocation-ga"
+version = "0.1.0"
+description = "Integer allocation of trade executions across funds with constraint-preserving genetic operators"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Julio Cesar Barros Menescal Carneiro" }]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["numpy>=1.26", "pandas>=2.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+# Exact versions for reproducing the published results: experiments/requirements.txt
+experiments = ["matplotlib>=3.8"]
+
+[project.scripts]
+execution-allocation = "execution_allocation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

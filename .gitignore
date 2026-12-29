@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+
+# Local inputs and outputs: only the synthetic example is versioned
+/data/
+/output/
+*.pkl
+*.xlsx
+*.zip
+.env
+
+# Local benchmark runs
+/my-run/
+/.venv-experiments/

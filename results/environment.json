@@ -1,0 +1,37 @@
+{
+  "python": "3.13.7",
+  "platform": "Windows 11 AMD64",
+  "processor": "Intel64 Family 6 Model 140 Stepping 2, GenuineIntel",
+  "packages": {
+    "fund-execution-allocation-ga": "0.1.0",
+    "numpy": "2.6.0",
+    "pandas": "3.1.2"
+  },
+  "blas": {
+    "name": "scipy-openblas",
+    "version": "0.3.34.481.7"
+  },
+  "algorithm_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "scenario_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "workers": 6,
+  "minutes": 20.2
+}

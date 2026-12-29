@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">A cycle move keeps every total</title>
+<desc id="d">A 3 by 3 allocation matrix before and after moving 20 shares around six cells. Every row and column gains 20 and loses 20, so all totals stay the same while fund averages change.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5c626b"/></marker></defs>
+<rect width="800" height="520" fill="#ffffff"/>
+<text x="16" y="36" font-size="22" fill="#23272e" font-weight="700" text-anchor="start">Before</text>
+<text x="117" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund A</text>
+<text x="195" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund B</text>
+<text x="273" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund C</text>
+<text x="340" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Total</text>
+<text x="16" y="121" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 1</text>
+<rect x="78" y="82" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="117" y="110" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">60</text>
+<text x="117" y="134" font-size="19" fill="#23272e" font-weight="700" text-anchor="middle">−20</text>
+<rect x="156" y="82" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="195" y="110" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">30</text>
+<text x="195" y="134" font-size="19" fill="#961a2a" font-weight="700" text-anchor="middle">+20</text>
+<rect x="234" y="82" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="273" y="122" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">10</text>
+<text x="340" y="122" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">100</text>
+<text x="16" y="185" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 2</text>
+<rect x="78" y="146" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="117" y="186" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">40</text>
+<rect x="156" y="146" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="195" y="174" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">50</text>
+<text x="195" y="198" font-size="19" fill="#23272e" font-weight="700" text-anchor="middle">−20</text>
+<rect x="234" y="146" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="273" y="174" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">0</text>
+<text x="273" y="198" font-size="19" fill="#961a2a" font-weight="700" text-anchor="middle">+20</text>
+<text x="340" y="186" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">90</text>
+<text x="16" y="249" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 3</text>
+<rect x="78" y="210" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="117" y="238" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">20</text>
+<text x="117" y="262" font-size="19" fill="#961a2a" font-weight="700" text-anchor="middle">+20</text>
+<rect x="156" y="210" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="195" y="250" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">10</text>
+<rect x="234" y="210" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="273" y="238" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">30</text>
+<text x="273" y="262" font-size="19" fill="#23272e" font-weight="700" text-anchor="middle">−20</text>
+<text x="340" y="250" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">60</text>
+<text x="16" y="306" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Total</text>
+<text x="16" y="344" font-size="16" fill="#5c626b" font-weight="400" text-anchor="start">Average</text>
+<text x="117" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">120</text>
+<text x="117" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.067</text>
+<text x="195" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">90</text>
+<text x="195" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.078</text>
+<text x="273" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">40</text>
+<text x="273" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.150</text>
+<text x="430" y="36" font-size="22" fill="#23272e" font-weight="700" text-anchor="start">After</text>
+<text x="531" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund A</text>
+<text x="609" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund B</text>
+<text x="687" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Fund C</text>
+<text x="754" y="70" font-size="18" fill="#5c626b" font-weight="400" text-anchor="middle">Total</text>
+<text x="430" y="121" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 1</text>
+<rect x="492" y="82" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="531" y="122" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">40</text>
+<rect x="570" y="82" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="609" y="122" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">50</text>
+<rect x="648" y="82" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="687" y="122" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">10</text>
+<text x="754" y="122" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">100</text>
+<text x="430" y="185" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 2</text>
+<rect x="492" y="146" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="531" y="186" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">40</text>
+<rect x="570" y="146" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="609" y="186" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">30</text>
+<rect x="648" y="146" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="687" y="186" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">20</text>
+<text x="754" y="186" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">90</text>
+<text x="430" y="249" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Exec 3</text>
+<rect x="492" y="210" width="78" height="64" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="531" y="250" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">40</text>
+<rect x="570" y="210" width="78" height="64" rx="0" fill="#ffffff" stroke="#d2d5d9" stroke-width="1"/>
+<text x="609" y="250" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">10</text>
+<rect x="648" y="210" width="78" height="64" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="687" y="250" font-size="22" fill="#23272e" font-weight="600" text-anchor="middle">10</text>
+<text x="754" y="250" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">60</text>
+<text x="430" y="306" font-size="18" fill="#5c626b" font-weight="400" text-anchor="start">Total</text>
+<text x="430" y="344" font-size="16" fill="#5c626b" font-weight="400" text-anchor="start">Average</text>
+<text x="531" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">120</text>
+<text x="531" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.100</text>
+<text x="609" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">90</text>
+<text x="609" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.056</text>
+<text x="687" y="306" font-size="21" fill="#23272e" font-weight="700" text-anchor="middle">40</text>
+<text x="687" y="344" font-size="19" fill="#23272e" font-weight="400" text-anchor="middle">10.100</text>
+<path d="M376 178H418" fill="none" stroke="#5c626b" stroke-width="2" opacity="1" marker-end="url(#a)"/>
+<rect x="16" y="372" width="24" height="24" rx="0" fill="#e2e4e8" stroke="#d2d5d9" stroke-width="1"/>
+<text x="48" y="390" font-size="18" fill="#23272e" font-weight="400" text-anchor="start">gives 20 shares</text>
+<rect x="206" y="372" width="24" height="24" rx="0" fill="#f7dee1" stroke="#d2d5d9" stroke-width="1"/>
+<text x="238" y="390" font-size="18" fill="#23272e" font-weight="400" text-anchor="start">receives 20 shares</text>
+<text x="16" y="430" font-size="19" fill="#23272e" font-weight="700" text-anchor="start">No row or column total changes, so the allocation stays feasible.</text>
+<text x="16" y="460" font-size="18" fill="#23272e" font-weight="400" text-anchor="start">Here the mean deviation from the order&#x27;s 10.084 also falls, from 0.030 to 0.020.</text>
+<text x="16" y="494" font-size="17" fill="#5c626b" font-weight="400" text-anchor="start">Invented numbers; prices 10.00, 10.10 and 10.20. Not every move improves the objective.</text>
+</svg>

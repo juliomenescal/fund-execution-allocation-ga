@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Constraint-Preserving Fund Execution Allocation</title>
+<desc id="d">Project title next to a 3 by 3 matrix whose cells gain or lose k shares around a cycle.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5c626b"/></marker></defs>
+<rect width="1200" height="300" fill="#23272e"/>
+<text x="60" y="104" font-size="54" fill="#ffffff" font-weight="700" text-anchor="start">Constraint-Preserving</text>
+<text x="60" y="168" font-size="54" fill="#ffffff" font-weight="700" text-anchor="start">Fund Execution Allocation</text>
+<text x="60" y="218" font-size="27" fill="#f0c4c9" font-weight="400" text-anchor="start">Integer optimization for financial trade allocation</text>
+<text x="60" y="262" font-size="26" fill="#ffffff" font-weight="600" text-anchor="start">Julio Cesar Menescal</text>
+<rect x="900" y="32" width="72" height="72" rx="6" fill="#5a616b" stroke="none" stroke-width="1"/>
+<text x="936" y="77" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">−k</text>
+<rect x="980" y="32" width="72" height="72" rx="6" fill="#a51d2d" stroke="none" stroke-width="1"/>
+<text x="1016" y="77" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">+k</text>
+<rect x="1060" y="32" width="72" height="72" rx="6" fill="#333940" stroke="none" stroke-width="1"/>
+<rect x="900" y="112" width="72" height="72" rx="6" fill="#333940" stroke="none" stroke-width="1"/>
+<rect x="980" y="112" width="72" height="72" rx="6" fill="#5a616b" stroke="none" stroke-width="1"/>
+<text x="1016" y="157" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">−k</text>
+<rect x="1060" y="112" width="72" height="72" rx="6" fill="#a51d2d" stroke="none" stroke-width="1"/>
+<text x="1096" y="157" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">+k</text>
+<rect x="900" y="192" width="72" height="72" rx="6" fill="#a51d2d" stroke="none" stroke-width="1"/>
+<text x="936" y="237" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">+k</text>
+<rect x="980" y="192" width="72" height="72" rx="6" fill="#333940" stroke="none" stroke-width="1"/>
+<rect x="1060" y="192" width="72" height="72" rx="6" fill="#5a616b" stroke="none" stroke-width="1"/>
+<text x="1096" y="237" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle">−k</text>
+</svg>

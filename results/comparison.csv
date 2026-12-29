@@ -1,0 +1,301 @@
+scenario_id,executions,profile,seed,method,fitness,evaluations,seconds
+1,20,uniform,0,genetic algorithm,1.4611560175126215e-06,68537,39.54
+1,20,uniform,0,pro-rata rounding,0.00014540911344044596,1,0.001
+1,20,uniform,0,local search (random start),2.1017690396973876e-06,68537,13.45
+1,20,uniform,0,local search (pro-rata start),2.56132022139847e-06,68537,11.851
+1,20,uniform,0,tick lower bound,1.2668484106310865e-06,0,
+1,20,uniform,1,genetic algorithm,1.733810388297267e-06,63940,36.869
+1,20,uniform,1,pro-rata rounding,0.00014540911344044596,1,0.0
+1,20,uniform,1,local search (random start),2.8379578242976322e-06,63940,11.924
+1,20,uniform,1,local search (pro-rata start),1.8062117940568594e-06,63940,12.833
+1,20,uniform,1,tick lower bound,1.2668484106310865e-06,0,
+1,20,uniform,2,genetic algorithm,1.829564843329005e-06,66017,33.951
+1,20,uniform,2,pro-rata rounding,0.00014540911344044596,1,0.001
+1,20,uniform,2,local search (random start),1.960708795323285e-06,66017,12.406
+1,20,uniform,2,local search (pro-rata start),2.1106869561767403e-06,66017,11.686
+1,20,uniform,2,tick lower bound,1.2668484106310865e-06,0,
+1,20,uniform,3,genetic algorithm,2.492902048937632e-06,64048,33.725
+1,20,uniform,3,pro-rata rounding,0.00014540911344044596,1,0.001
+1,20,uniform,3,local search (random start),2.0440788404130217e-06,64048,12.031
+1,20,uniform,3,local search (pro-rata start),2.9372049805687084e-06,64048,11.538
+1,20,uniform,3,tick lower bound,1.2668484106310865e-06,0,
+1,20,uniform,4,genetic algorithm,1.62911628661296e-06,63721,33.44
+1,20,uniform,4,pro-rata rounding,0.00014540911344044596,1,0.0
+1,20,uniform,4,local search (random start),1.8295648415526482e-06,63721,12.277
+1,20,uniform,4,local search (pro-rata start),1.5344748375648958e-06,63721,11.756
+1,20,uniform,4,tick lower bound,1.2668484106310865e-06,0,
+2,20,normal,0,genetic algorithm,7.805477254170986e-07,66807,33.258
+2,20,normal,0,pro-rata rounding,0.00033815461559960625,1,0.001
+2,20,normal,0,local search (random start),1.9463933724021367e-06,66807,13.096
+2,20,normal,0,local search (pro-rata start),2.726933336916204e-06,66807,13.138
+2,20,normal,0,tick lower bound,2.3633957240893495e-07,0,
+2,20,normal,1,genetic algorithm,1.0135700042231595e-06,64480,37.835
+2,20,normal,1,pro-rata rounding,0.00033815461559960625,1,0.001
+2,20,normal,1,local search (random start),2.7134111419968576e-06,64480,13.625
+2,20,normal,1,local search (pro-rata start),3.713367365894745e-06,64480,15.885
+2,20,normal,1,tick lower bound,2.3633957240893495e-07,0,
+2,20,normal,2,genetic algorithm,6.249547883641071e-07,63822,37.033
+2,20,normal,2,pro-rata rounding,0.00033815461559960625,1,0.001
+2,20,normal,2,local search (random start),2.6012286250913044e-06,63822,16.713
+2,20,normal,2,local search (pro-rata start),1.3278930979983745e-06,63822,15.046
+2,20,normal,2,tick lower bound,2.3633957240893495e-07,0,
+2,20,normal,3,genetic algorithm,3.9193250955804615e-07,63994,37.545
+2,20,normal,3,pro-rata rounding,0.00033815461559960625,1,0.001
+2,20,normal,3,local search (random start),5.3571219016390614e-06,63994,13.798
+2,20,normal,3,local search (pro-rata start),3.7051137222003185e-06,63994,13.822
+2,20,normal,3,tick lower bound,2.3633957240893495e-07,0,
+2,20,normal,4,genetic algorithm,2.035994400628738e-06,61141,33.941
+2,20,normal,4,pro-rata rounding,0.00033815461559960625,1,0.0
+2,20,normal,4,local search (random start),1.5579784040653522e-06,61141,17.604
+2,20,normal,4,local search (pro-rata start),7.617208129436411e-06,61141,15.268
+2,20,normal,4,tick lower bound,2.3633957240893495e-07,0,
+3,20,random_walk,0,genetic algorithm,8.54339689955926e-07,74870,47.815
+3,20,random_walk,0,pro-rata rounding,8.823274814181066e-05,1,0.001
+3,20,random_walk,0,local search (random start),1.2641501800914057e-06,74870,15.483
+3,20,random_walk,0,local search (pro-rata start),8.543396858110933e-07,74870,15.455
+3,20,random_walk,0,tick lower bound,8.067206438053029e-07,0,
+3,20,random_walk,1,genetic algorithm,9.706839557329279e-07,68959,47.25
+3,20,random_walk,1,pro-rata rounding,8.823274814181066e-05,1,0.0
+3,20,random_walk,1,local search (random start),1.2873789832686573e-06,68959,15.017
+3,20,random_walk,1,local search (pro-rata start),1.2663268282864237e-06,68959,15.145
+3,20,random_walk,1,tick lower bound,8.067206438053029e-07,0,
+3,20,random_walk,2,genetic algorithm,9.706839563250469e-07,67276,42.072
+3,20,random_walk,2,pro-rata rounding,8.823274814181066e-05,1,0.0
+3,20,random_walk,2,local search (random start),1.0254184926357841e-06,67276,10.02
+3,20,random_walk,2,local search (pro-rata start),1.0256587916757098e-06,67276,10.023
+3,20,random_walk,2,tick lower bound,8.067206438053029e-07,0,
+3,20,random_walk,3,genetic algorithm,8.311108850023174e-07,69927,40.372
+3,20,random_walk,3,pro-rata rounding,8.823274814181066e-05,1,0.0
+3,20,random_walk,3,local search (random start),1.621019363777047e-06,69927,10.302
+3,20,random_walk,3,local search (pro-rata start),1.3421135213557516e-06,69927,10.206
+3,20,random_walk,3,tick lower bound,8.067206438053029e-07,0,
+3,20,random_walk,4,genetic algorithm,8.311108855944364e-07,68819,39.469
+3,20,random_walk,4,pro-rata rounding,8.823274814181066e-05,1,0.0
+3,20,random_walk,4,local search (random start),1.2663268312470184e-06,68819,10.054
+3,20,random_walk,4,local search (pro-rata start),9.216631683036288e-07,68819,9.804
+3,20,random_walk,4,tick lower bound,8.067206438053029e-07,0,
+4,100,uniform,0,genetic algorithm,2.2098829527787225e-06,61158,37.388
+4,100,uniform,0,pro-rata rounding,0.0007630607255328196,1,0.002
+4,100,uniform,0,local search (random start),1.702854235693015e-06,61158,11.545
+4,100,uniform,0,local search (pro-rata start),1.3755646079971484e-06,61158,11.084
+4,100,uniform,0,tick lower bound,1.375564614797352e-06,0,
+4,100,uniform,1,genetic algorithm,1.7641798291852713e-06,61329,32.754
+4,100,uniform,1,pro-rata rounding,0.0007630607255328196,1,0.002
+4,100,uniform,1,local search (random start),1.852604139429559e-06,61329,11.56
+4,100,uniform,1,local search (pro-rata start),1.7433540033806594e-06,61329,10.456
+4,100,uniform,1,tick lower bound,1.375564614797352e-06,0,
+4,100,uniform,2,genetic algorithm,2.884101928538977e-06,65622,34.582
+4,100,uniform,2,pro-rata rounding,0.0007630607255328196,1,0.003
+4,100,uniform,2,local search (random start),1.54664186879927e-06,65622,11.815
+4,100,uniform,2,local search (pro-rata start),1.7329582308415563e-06,65622,11.527
+4,100,uniform,2,tick lower bound,1.375564614797352e-06,0,
+4,100,uniform,3,genetic algorithm,2.2098829510023657e-06,65005,28.41
+4,100,uniform,3,pro-rata rounding,0.0007630607255328196,1,0.002
+4,100,uniform,3,local search (random start),1.6274582973115532e-06,65005,11.366
+4,100,uniform,3,local search (pro-rata start),1.8223853377463684e-06,65005,12.048
+4,100,uniform,3,tick lower bound,1.375564614797352e-06,0,
+4,100,uniform,4,genetic algorithm,2.016073507841535e-06,61994,30.947
+4,100,uniform,4,pro-rata rounding,0.0007630607255328196,1,0.002
+4,100,uniform,4,local search (random start),1.8928059925353107e-06,61994,10.911
+4,100,uniform,4,local search (pro-rata start),1.5698722209596856e-06,61994,11.352
+4,100,uniform,4,tick lower bound,1.375564614797352e-06,0,
+5,100,normal,0,genetic algorithm,2.255592718232909e-06,63287,29.122
+5,100,normal,0,pro-rata rounding,0.0007125634309369152,1,0.002
+5,100,normal,0,local search (random start),2.4936879476911145e-06,63287,10.757
+5,100,normal,0,local search (pro-rata start),2.1665516397225324e-06,63287,11.308
+5,100,normal,0,tick lower bound,2.129770029294965e-06,0,
+5,100,normal,1,genetic algorithm,2.1583414593351335e-06,66739,31.884
+5,100,normal,1,pro-rata rounding,0.0007125634309369152,1,0.002
+5,100,normal,1,local search (random start),2.1665516355776995e-06,66739,11.498
+5,100,normal,1,local search (pro-rata start),2.3526490675607192e-06,66739,11.918
+5,100,normal,1,tick lower bound,2.129770029294965e-06,0,
+5,100,normal,2,genetic algorithm,2.5469566775626618e-06,62686,28.566
+5,100,normal,2,pro-rata rounding,0.0007125634309369152,1,0.003
+5,100,normal,2,local search (random start),2.158341454598182e-06,62686,11.545
+5,100,normal,2,local search (pro-rata start),2.2130092484455113e-06,62686,11.177
+5,100,normal,2,tick lower bound,2.129770029294965e-06,0,
+5,100,normal,3,genetic algorithm,2.643476359883342e-06,64148,28.708
+5,100,normal,3,pro-rata rounding,0.0007125634309369152,1,0.002
+5,100,normal,3,local search (random start),2.5382098248390625e-06,64148,11.524
+5,100,normal,3,local search (pro-rata start),2.2555927117196006e-06,64148,11.5
+5,100,normal,3,tick lower bound,2.129770029294965e-06,0,
+5,100,normal,4,genetic algorithm,2.68144014903271e-06,62703,29.72
+5,100,normal,4,pro-rata rounding,0.0007125634309369152,1,0.002
+5,100,normal,4,local search (random start),3.6019341761080645e-06,62703,11.047
+5,100,normal,4,local search (pro-rata start),2.3330220629465734e-06,62703,11.783
+5,100,normal,4,tick lower bound,2.129770029294965e-06,0,
+6,100,random_walk,0,genetic algorithm,1.5563341898191159e-06,67374,35.012
+6,100,random_walk,0,pro-rata rounding,9.599646383406935e-05,1,0.002
+6,100,random_walk,0,local search (random start),1.556334188634878e-06,67374,12.161
+6,100,random_walk,0,local search (pro-rata start),1.5563341827136885e-06,67374,12.604
+6,100,random_walk,0,tick lower bound,1.4912935448043178e-06,0,
+6,100,random_walk,1,genetic algorithm,1.556334191003354e-06,67971,35.861
+6,100,random_walk,1,pro-rata rounding,9.599646383406935e-05,1,0.002
+6,100,random_walk,1,local search (random start),1.5563341833058075e-06,67971,12.113
+6,100,random_walk,1,local search (pro-rata start),1.5563341856742834e-06,67971,13.067
+6,100,random_walk,1,tick lower bound,1.4912935448043178e-06,0,
+6,100,random_walk,2,genetic algorithm,1.556334191003354e-06,66582,33.047
+6,100,random_walk,2,pro-rata rounding,9.599646383406935e-05,1,0.002
+6,100,random_walk,2,local search (random start),1.5610609735243013e-06,66582,11.752
+6,100,random_walk,2,local search (pro-rata start),1.5563341833058075e-06,66582,12.749
+6,100,random_walk,2,tick lower bound,1.4912935448043178e-06,0,
+6,100,random_walk,3,genetic algorithm,1.7553685947765036e-06,66840,32.926
+6,100,random_walk,3,pro-rata rounding,9.599646383406935e-05,1,0.002
+6,100,random_walk,3,local search (random start),1.5563341815294507e-06,66840,11.772
+6,100,random_walk,3,local search (pro-rata start),1.6578476606336305e-06,66840,12.847
+6,100,random_walk,3,tick lower bound,1.4912935448043178e-06,0,
+6,100,random_walk,4,genetic algorithm,1.5563341921875917e-06,69870,34.354
+6,100,random_walk,4,pro-rata rounding,9.599646383406935e-05,1,0.003
+6,100,random_walk,4,local search (random start),1.5706586111718934e-06,69870,13.428
+6,100,random_walk,4,local search (pro-rata start),1.5563341797530938e-06,69870,12.986
+6,100,random_walk,4,tick lower bound,1.4912935448043178e-06,0,
+7,300,uniform,0,genetic algorithm,1.976501281456914e-06,64066,40.361
+7,300,uniform,0,pro-rata rounding,0.0012267533772896873,1,0.008
+7,300,uniform,0,local search (random start),1.9678665665878725e-06,64066,22.641
+7,300,uniform,0,local search (pro-rata start),1.786433028172496e-06,64066,17.493
+7,300,uniform,0,tick lower bound,1.7673854168932052e-06,0,
+7,300,uniform,1,genetic algorithm,2.5788909064535423e-06,66729,38.702
+7,300,uniform,1,pro-rata rounding,0.0012267533772896873,1,0.005
+7,300,uniform,1,local search (random start),1.786433027580377e-06,66729,20.119
+7,300,uniform,1,local search (pro-rata start),1.7864330323173287e-06,66729,17.182
+7,300,uniform,1,tick lower bound,1.7673854168932052e-06,0,
+7,300,uniform,2,genetic algorithm,1.7864330364621612e-06,63599,40.208
+7,300,uniform,2,pro-rata rounding,0.0012267533772896873,1,0.011
+7,300,uniform,2,local search (random start),1.8110635728874058e-06,63599,18.374
+7,300,uniform,2,local search (pro-rata start),2.1292581386944676e-06,63599,15.969
+7,300,uniform,2,tick lower bound,1.7673854168932052e-06,0,
+7,300,uniform,3,genetic algorithm,1.890962656384924e-06,63134,41.87
+7,300,uniform,3,pro-rata rounding,0.0012267533772896873,1,0.005
+7,300,uniform,3,local search (random start),1.7864330311330907e-06,63134,17.928
+7,300,uniform,3,local search (pro-rata start),1.8719716644947464e-06,63134,15.642
+7,300,uniform,3,tick lower bound,1.7673854168932052e-06,0,
+7,300,uniform,4,genetic algorithm,1.967866572509062e-06,65579,36.792
+7,300,uniform,4,pro-rata rounding,0.0012267533772896873,1,0.009
+7,300,uniform,4,local search (random start),1.8110635728874058e-06,65579,19.855
+7,300,uniform,4,local search (pro-rata start),1.8110635770322385e-06,65579,16.12
+7,300,uniform,4,tick lower bound,1.7673854168932052e-06,0,
+8,300,normal,0,genetic algorithm,9.438371482891247e-07,64070,41.477
+8,300,normal,0,pro-rata rounding,0.0018448571904835138,1,0.006
+8,300,normal,0,local search (random start),5.909903115034846e-07,64070,16.27
+8,300,normal,0,local search (pro-rata start),5.909903138719604e-07,64070,15.801
+8,300,normal,0,tick lower bound,5.909903146004711e-07,0,
+8,300,normal,1,genetic algorithm,7.255278067219706e-07,64207,32.84
+8,300,normal,1,pro-rata rounding,0.0018448571904835138,1,0.005
+8,300,normal,1,local search (random start),6.413193798238126e-07,64207,15.378
+8,300,normal,1,local search (pro-rata start),5.909903120956036e-07,64207,19.865
+8,300,normal,1,tick lower bound,5.909903146004711e-07,0,
+8,300,normal,2,genetic algorithm,7.091074435786974e-07,70458,32.442
+8,300,normal,2,pro-rata rounding,0.0018448571904835138,1,0.003
+8,300,normal,2,local search (random start),8.918393318661325e-07,70458,17.536
+8,300,normal,2,local search (pro-rata start),6.413193821922883e-07,70458,21.72
+8,300,normal,2,tick lower bound,5.909903146004711e-07,0,
+8,300,normal,3,genetic algorithm,8.356269951548256e-07,68720,33.931
+8,300,normal,3,pro-rata rounding,0.0018448571904835138,1,0.005
+8,300,normal,3,local search (random start),5.909903144640793e-07,68720,17.694
+8,300,normal,3,local search (pro-rata start),9.198354113948426e-07,68720,24.311
+8,300,normal,3,tick lower bound,5.909903146004711e-07,0,
+8,300,normal,4,genetic algorithm,6.413193904819536e-07,65869,31.633
+8,300,normal,4,pro-rata rounding,0.0018448571904835138,1,0.005
+8,300,normal,4,local search (random start),6.933171968389237e-07,65869,17.165
+8,300,normal,4,local search (pro-rata start),5.909903079507709e-07,65869,22.246
+8,300,normal,4,tick lower bound,5.909903146004711e-07,0,
+9,300,random_walk,0,genetic algorithm,4.3064717777004563e-07,66813,36.026
+9,300,random_walk,0,pro-rata rounding,0.0008335336804303021,1,0.005
+9,300,random_walk,0,local search (random start),3.9322402341686785e-07,66813,17.651
+9,300,random_walk,0,local search (pro-rata start),3.9322402578534366e-07,66813,21.402
+9,300,random_walk,0,tick lower bound,3.7483322731481243e-07,0,
+9,300,random_walk,1,genetic algorithm,3.9322403229865205e-07,65687,36.465
+9,300,random_walk,1,pro-rata rounding,0.0008335336804303021,1,0.005
+9,300,random_walk,1,local search (random start),5.284030558290927e-07,65687,21.107
+9,300,random_walk,1,local search (pro-rata start),3.932240299301763e-07,65687,17.97
+9,300,random_walk,1,tick lower bound,3.7483322731481243e-07,0,
+9,300,random_walk,2,genetic algorithm,3.932240299301763e-07,67304,41.348
+9,300,random_walk,2,pro-rata rounding,0.0008335336804303021,1,0.005
+9,300,random_walk,2,local search (random start),4.288014684069215e-07,67304,15.766
+9,300,random_walk,2,local search (pro-rata start),3.932240305222952e-07,67304,15.731
+9,300,random_walk,2,tick lower bound,3.7483322731481243e-07,0,
+9,300,random_walk,3,genetic algorithm,5.875316369715241e-07,69388,38.905
+9,300,random_walk,3,pro-rata rounding,0.0008335336804303021,1,0.005
+9,300,random_walk,3,local search (random start),4.2880147492022996e-07,69388,16.434
+9,300,random_walk,3,local search (pro-rata start),3.932240305222952e-07,69388,16.528
+9,300,random_walk,3,tick lower bound,3.7483322731481243e-07,0,
+9,300,random_walk,4,genetic algorithm,3.9322402874593837e-07,63568,35.108
+9,300,random_walk,4,pro-rata rounding,0.0008335336804303021,1,0.003
+9,300,random_walk,4,local search (random start),5.28403052868498e-07,63568,15.005
+9,300,random_walk,4,local search (pro-rata start),3.9322402933805733e-07,63568,14.982
+9,300,random_walk,4,tick lower bound,3.7483322731481243e-07,0,
+10,1000,uniform,0,genetic algorithm,1.9005318569279932e-06,64584,51.09
+10,1000,uniform,0,pro-rata rounding,0.002868532839629623,1,0.017
+10,1000,uniform,0,local search (random start),1.9005318545595173e-06,64584,31.02
+10,1000,uniform,0,local search (pro-rata start),1.90053185870435e-06,64584,31.662
+10,1000,uniform,0,tick lower bound,1.8973572517194866e-06,0,
+10,1000,uniform,1,genetic algorithm,2.0122997792526576e-06,66782,54.889
+10,1000,uniform,1,pro-rata rounding,0.002868532839629623,1,0.017
+10,1000,uniform,1,local search (random start),1.9005318628491825e-06,66782,32.414
+10,1000,uniform,1,local search (pro-rata start),1.9005318616649447e-06,66782,33.325
+10,1000,uniform,1,tick lower bound,1.8973572517194866e-06,0,
+10,1000,uniform,2,genetic algorithm,2.039667053329216e-06,62650,50.026
+10,1000,uniform,2,pro-rata rounding,0.002868532839629623,1,0.016
+10,1000,uniform,2,local search (random start),1.9005318604807069e-06,62650,30.498
+10,1000,uniform,2,local search (pro-rata start),2.0122997798447764e-06,62650,30.907
+10,1000,uniform,2,tick lower bound,1.8973572517194866e-06,0,
+10,1000,uniform,3,genetic algorithm,2.094105216343678e-06,64738,49.925
+10,1000,uniform,3,pro-rata rounding,0.002868532839629623,1,0.019
+10,1000,uniform,3,local search (random start),2.0122997810290144e-06,64738,32.772
+10,1000,uniform,3,local search (pro-rata start),1.9005318592964688e-06,64738,32.892
+10,1000,uniform,3,tick lower bound,1.8973572517194866e-06,0,
+10,1000,uniform,4,genetic algorithm,1.9005318521910415e-06,67618,51.853
+10,1000,uniform,4,pro-rata rounding,0.002868532839629623,1,0.016
+10,1000,uniform,4,local search (random start),1.9005318563358742e-06,67618,34.4
+10,1000,uniform,4,local search (pro-rata start),1.9005318598885879e-06,67618,33.834
+10,1000,uniform,4,tick lower bound,1.8973572517194866e-06,0,
+11,1000,normal,0,genetic algorithm,1.6890709376345587e-06,74046,50.924
+11,1000,normal,0,pro-rata rounding,0.0007390148000651445,1,0.017
+11,1000,normal,0,local search (random start),1.6580911855375764e-06,74046,37.392
+11,1000,normal,0,local search (pro-rata start),1.6580911944193606e-06,74046,37.477
+11,1000,normal,0,tick lower bound,1.5787261178679998e-06,0,
+11,1000,normal,1,genetic algorithm,1.6580911938272418e-06,66113,52.421
+11,1000,normal,1,pro-rata rounding,0.0007390148000651445,1,0.016
+11,1000,normal,1,local search (random start),1.6580911825769817e-06,66113,31.842
+11,1000,normal,1,local search (pro-rata start),1.6580911961957174e-06,66113,32.65
+11,1000,normal,1,tick lower bound,1.5787261178679998e-06,0,
+11,1000,normal,2,genetic algorithm,2.631586950130327e-06,72856,54.963
+11,1000,normal,2,pro-rata rounding,0.0007390148000651445,1,0.026
+11,1000,normal,2,local search (random start),1.658091190866647e-06,72856,34.624
+11,1000,normal,2,local search (pro-rata start),1.6580911956035986e-06,72856,36.126
+11,1000,normal,2,tick lower bound,1.5787261178679998e-06,0,
+11,1000,normal,3,genetic algorithm,2.2656445638110276e-06,66136,51.346
+11,1000,normal,3,pro-rata rounding,0.0007390148000651445,1,0.016
+11,1000,normal,3,local search (random start),1.6580912009326691e-06,66136,31.452
+11,1000,normal,3,local search (pro-rata start),1.6580912038932638e-06,66136,32.617
+11,1000,normal,3,tick lower bound,1.5787261178679998e-06,0,
+11,1000,normal,4,genetic algorithm,1.8523988008685894e-06,64820,49.714
+11,1000,normal,4,pro-rata rounding,0.0007390148000651445,1,0.016
+11,1000,normal,4,local search (random start),1.658091190866647e-06,64820,31.407
+11,1000,normal,4,local search (pro-rata start),1.658091201524788e-06,64820,44.158
+11,1000,normal,4,tick lower bound,1.5787261178679998e-06,0,
+12,1000,random_walk,0,genetic algorithm,1.3289238302386745e-06,67870,55.98
+12,1000,random_walk,0,pro-rata rounding,0.00815112450447586,1,0.014
+12,1000,random_walk,0,local search (random start),1.3289238166199386e-06,67870,35.726
+12,1000,random_walk,0,local search (pro-rata start),1.3289238207647713e-06,67870,70.838
+12,1000,random_walk,0,tick lower bound,1.3194000250900817e-06,0,
+12,1000,random_walk,1,genetic algorithm,1.3289238302386745e-06,75602,56.392
+12,1000,random_walk,1,pro-rata rounding,0.00815112450447586,1,0.024
+12,1000,random_walk,1,local search (random start),1.3289238361598639e-06,75602,46.621
+12,1000,random_walk,1,local search (pro-rata start),1.3289238172120577e-06,75602,78.534
+12,1000,random_walk,1,tick lower bound,1.3194000250900817e-06,0,
+12,1000,random_walk,2,genetic algorithm,1.3289238278701987e-06,67536,57.128
+12,1000,random_walk,2,pro-rata rounding,0.00815112450447586,1,0.029
+12,1000,random_walk,2,local search (random start),1.328923813659344e-06,67536,56.727
+12,1000,random_walk,2,local search (pro-rata start),1.328923813067225e-06,67536,51.8
+12,1000,random_walk,2,tick lower bound,1.3194000250900817e-06,0,
+12,1000,random_walk,3,genetic algorithm,1.328923834975626e-06,68767,79.148
+12,1000,random_walk,3,pro-rata rounding,0.00815112450447586,1,0.021
+12,1000,random_walk,3,local search (random start),1.3289238065539166e-06,68767,66.733
+12,1000,random_walk,3,local search (pro-rata start),1.3289238077381544e-06,68767,39.184
+12,1000,random_walk,3,tick lower bound,1.3194000250900817e-06,0,
+12,1000,random_walk,4,genetic algorithm,1.3289238219490092e-06,70024,89.738
+12,1000,random_walk,4,pro-rata rounding,0.00815112450447586,1,0.061
+12,1000,random_walk,4,local search (random start),1.3289238148435818e-06,70024,55.111
+12,1000,random_walk,4,local search (pro-rata start),1.3289238266859609e-06,70024,41.967
+12,1000,random_walk,4,tick lower bound,1.3194000250900817e-06,0,
